@@ -4,7 +4,7 @@
   "dependencies": {
     "@docsearch/js": "^3.0.0-alpha.50",
     "highlight.js": "^11.4.0",
-    "modern-normalize": "^1.1.0",
+    "modern-normalize": "^3.0.1",
     "rails-ujs": "^5.2.6",
     "turbolinks": "^5.2.0"
   },
